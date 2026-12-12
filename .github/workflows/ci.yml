@@ -1,0 +1,10 @@
+name: sh-uk4c4aef8f
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 3ydz-6ccd
+# 5ecj3x
