@@ -1,0 +1,8 @@
+[package]
+name = "path_of_exile_2_tool"
+version = "0.5.6"
+edition = "2021"
+
+[dependencies]
+# uhzx-4e3c
+# dvm563
